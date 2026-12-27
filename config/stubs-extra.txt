@@ -1,0 +1,12 @@
+# Correcciones a mano sobre lo que detectan ps2_analyzer y Ghidra (SCES_509.82).
+#   nombre@0xDIRECCION   conecta esa funcion con la del runtime
+#   -0xDIRECCION         deja el codigo original del juego en esa direccion
+sceCdDiskReady@0x002B9458
+sceSifFreeSysMemory@0x002C2E20
+sceSifFreeIopHeap@0x002C2E98
+# El bucle original atiende las llamadas del IOP (avisos de fin de transferencia de sonido, sid 0x80000704).
+-0x002BF5A8
+# El sonido remoto original habla con SDRDRV.IRX, que se ejecuta de verdad; la imitacion del runtime no avisa del fin de las transferencias.
+-0x002B1700
+-0x002B17A8
+-0x002B1840

@@ -1,0 +1,281 @@
+# Mensaxes do xogo en galego.
+#   número|texto       mensaxe completa; vale tamén para as que din o mesmo ca ela
+# ^ centra a liña, / salta de liña, \ é unha barra de verdade, {9c} {9b} son datos do xogo {38}<nnnn> é outra mensaxe metida dentro.
+# As letras do xogo non teñen Ñ maiúscula.
+3043|^/Reiniciar esta carreira.//{38}<0be4>
+3044|^OK?
+3045|^/VOLVER AO MENÚ PRINCIPAL//{38}<0be6>
+4004|^Comezar nova tempada?//{38}<0fa5>
+4005|^Non poderás continuar a tempada anterior.
+4054|^/Saír dos adestramentos libres//{38}<0fd7>
+4059|^Se te retiras aquí, comezarás /^a carreira na posición/^{9c} da grella de saída. //{38}<0fdc>
+4061|^Se te retiras aquí, /^non te clasificarás para /^a carreira principal. //{38}<0fde>
+4068|^/ABANDONAR?//{38}<0fe5>
+5023|AMOSAR A TÚA MELLOR ESTELA
+5024|CARGAR DA MEMORY CARD (PS2)
+5025|AMOSAR TEMPO DE VOLTA DE PILOTO PROFESIONAL DE GP
+5026|AMOSAR ESTELA DO EQUIPO NAMCO
+5027|AMOSAR DATOS DE {9c}
+5032|^/Saír da CONTRARRELOXO.//{38}<13a9>
+5034|^/Reiniciar CONTRARRELOXO.//{38}<13ab>
+6017|DESAFÍO 17/Carreira Obstáculos{9c}/　　{9b}
+6018|DESAFÍO 18/Carreira Obstáculos{9c}/　　{9b}
+6019|DESAFÍO 19/Carreira Obstáculos{9c}/　　NFR990H(Hitomi)
+6020|DESAFÍO 20/Carreira Obstáculos{9c}/　　{9b}
+6021|DESAFÍO 21/Carreira Obstáculos{9c}/　　{9b}
+6022|DESAFÍO 22/Carreira Obstáculos{9c}/　　{9b}
+6023|DESAFÍO 23/Carreira Obstáculos{9c}/　　{9b}
+6024|DESAFÍO 24/Carreira Obstáculos{9c}/　　{9b}
+6025|DESAFÍO 25/Carreira Obstáculos{9c}/　　{9b}
+6026|DESAFÍO 26/Carreira Obstáculos{9c}/　　{9b}
+6027|DESAFÍO 27/Carreira Obstáculos{9c}/　　{9b}
+6028|DESAFÍO 28/Carreira Obstáculos{9c}/　　{9b}
+6029|DESAFÍO 29/Carreira Obstáculos{9c}/　　{9b}
+6030|DESAFÍO 30/Carreira Obstáculos{9c}/　　{9b}
+6031|DESAFÍO 31/Carreira Obstáculos{9c}/　　{9b}
+6032|DESAFÍO 32/Carreira Obstáculos{9c}/　　NFR990H(Hitomi)
+6033|DESAFÍO 33/Carreira Obstáculos{9c}/　　{9b}
+6034|DESAFÍO 34/Carreira Obstáculos{9c}/　　{9b}
+6035|DESAFÍO 35/Carreira Obstáculos{9c}/　　{9b}
+6036|DESAFÍO 36/Carreira Obstáculos{9c}/　　{9b}
+6037|DESAFÍO 37/Carreira Obstáculos{9c}/　　{9b}
+6038|DESAFÍO 38/Carreira Obstáculos{9c}/　　{9b}
+6090|DESAFÍO 90/CONTRARRELOXO:/SUZUKA/{9c}  
+6091|DESAFÍO 91/CONTRARRELOXO:/MUGELLO:/{9c}   
+6092|DESAFÍO 92/CONTRARRELOXO:/PHILLIP ISLAND/{9c}/2 voltas consecutivas/(sen saír)
+6093|DESAFÍO 93/CONTRARRELOXO:/VALENCIA/{9c}/2 voltas consecutivas/(sen saír)
+6094|DESAFÍO 94/LENDARIO:/Acaba 1° en JEREZ
+6095|DESAFÍO 95/LENDARIO:/Acaba 1° en DONINGTON
+6096|DESAFÍO 96/LENDARIO:/Acaba 1° en CATALUNYA
+6097|DESAFÍO 97/LENDARIO:/Acaba 1° en SACHSENRING
+6098|DESAFÍO 98/LENDARIO:/Acaba 1° en ASSEN
+6099|DESAFÍO 99/TEMPADA:/Gaña o Campionato
+6100|DESAFÍO 100/Completa todos os Desafíos
+6185|DESAFÍO 85/ARCADE:/Acaba 1° en ESTORIL/sen saír
+6186|DESAFÍO 86/ARCADE:/Acaba 1° en VALENCIA/sen saír
+6187|DESAFÍO 87/ARCADE:/Acaba 1° en PHILLIP ISLAND/sen saír
+6188|DESAFÍO 88/ARCADE:/Acaba 1° en SEPANG/sen saír
+6189|DESAFÍO 89/ARCADE:/Acaba 1° en BRNO/sen saír
+6190|DESAFÍO 90/CONTRARRELOXO:/SUZUKA/{9c}
+6191|DESAFÍO 91/CONTRARRELOXO:/MUGELLO: {9c} 
+6192|DESAFÍO 92/CONTRARRELOXO:/PHILLIP ISLAND/{9c}/3 voltas consecutivas/(sen saír)
+6193|DESAFÍO 93/CONTRARRELOXO:/VALENCIA/{9c}/3 voltas consecutivas/(sen saír)
+6194|DESAFÍO 94/LENDARIO-NORMAL:/Acaba 1° en JEREZ
+6195|DESAFÍO 95/LENDARIO-NORMAL:/Acaba 1° en DONINGTON
+6196|DESAFÍO 96/LENDARIO-NORMAL:/Acaba 1° en CATALUNYA
+6197|DESAFÍO 97/LENDARIO-NORMAL:/Acaba 1° en SACHSENRING
+6198|DESAFÍO 98/LENDARIO-NORMAL:/Acaba 1° en ASSEN
+6199|DESAFÍO 99/TEMPADA-NORMAL:/Gaña o Campionato
+6200|DESAFÍO 100/Completa todos os Desafíos (Prata)
+6285|DESAFÍO 85/ARCADE:/Acaba 1° en ESTORIL/sen chocar nin saír
+6286|DESAFÍO 86/ARCADE:/Acaba 1° en VALENCIA/sen chocar nin saír
+6287|DESAFÍO 87/ARCADE:/Acaba 1° en PHILLIP ISLAND/sen chocar nin saír
+6288|DESAFÍO 88/ARCADE:/Acaba 1° en SEPANG/sen chocar nin saír
+6289|DESAFÍO 89/ARCADE:/Acaba 1° en BRNO/sen chocar nin saír
+6292|DESAFÍO 92/CONTRARRELOXO:/PHILLIP ISLAND/{9c}/5 voltas consecutivas/(sen saír)
+6293|DESAFÍO 93/CONTRARRELOXO:/VALENCIA/{9c}/5 voltas consecutivas/(sen saír)
+6294|DESAFÍO 94/LENDARIO-DIFÍCIL:/Acaba 1° en JEREZ
+6295|DESAFÍO 95/LENDARIO-DIFÍCIL:/Acaba 1° en DONINGTON
+6296|DESAFÍO 96/LENDARIO-DIFÍCIL:/Acaba 1° en CATALUNYA
+6297|DESAFÍO 97/LENDARIO-DIFÍCIL:/Acaba 1° en SACHSENRING
+6298|DESAFÍO 98/LENDARIO-DIFÍCIL:/Acaba 1° en ASSEN
+6299|DESAFÍO 99/TEMPADA-DIFÍCIL:/Gaña o Campionato
+6300|DESAFÍO 100/Completa todos os Desafíos (Ouro)
+8021|^1 botón non pode ter 2 funcións.
+8034|1 botón non pode ter 2 funcións.
+9008|TEMPADA 
+9009|LENDAS
+9010|CONTRARRELOXO 
+9011|MULTIXOGADOR
+9014|SIM. NON
+9015|SIM. SI
+9016|VOLTA MÁIS RÁPIDA
+9017|XOGADOR
+9035|BALEIRO
+9036|NOVO CORREDOR
+9041|\Xan.\
+9045|\Mai.\
+9046|\Xuñ.\
+9047|\Xul.\
+9049|\Set.\
+9050|\Out.\
+9052|\Dec.\
+9060|VOLTA
+9061|VOLTAS
+9063|CHUVIOSO
+9068|1ª TEMPADA
+9069|2ª TEMPADA
+9070|3ª TEMPADA
+9071|4ª TEMPADA
+9072|TEMPADA Final
+9081|1ª ROLDA 
+9082|2ª ROLDA 
+9083|3ª ROLDA 
+9084|4ª ROLDA 
+9085|5ª ROLDA 
+9086|6ª ROLDA 
+9087|7ª ROLDA 
+9088|8ª ROLDA 
+9089|9ª ROLDA 
+9090|10ª ROLDA 
+9091|11ª ROLDA 
+9092|12ª ROLDA 
+9093|13ª ROLDA 
+9094|14ª ROLDA 
+9095|15ª ROLDA 
+9101|1 VOLTA
+9102|2 VOLTAS
+9103|3 VOLTAS
+9104|4 VOLTAS
+9105|5 VOLTAS
+9106|6 VOLTAS
+9107|7 VOLTAS
+9108|8 VOLTAS
+9109|9 VOLTAS
+9110|10 VOLTAS
+9111|11 VOLTAS
+9112|12 VOLTAS
+9113|13 VOLTAS
+9114|14 VOLTAS
+9115|15 VOLTAS
+9116|16 VOLTAS
+9117|17 VOLTAS
+9118|18 VOLTAS
+9119|19 VOLTAS
+9120|20 VOLTAS
+9121|21 VOLTAS
+9122|22 VOLTAS
+9123|23 VOLTAS
+9124|24 VOLTAS
+9125|25 VOLTAS
+9126|26 VOLTAS
+9127|27 VOLTAS
+9128|28 VOLTAS
+9129|29 VOLTAS
+9130|30 VOLTAS
+9131|31 VOLTAS
+9132|SIMULACIÓN NON
+9133|SIMULACIÓN SI
+9134|DATOS CORROMPIDOS
+10000|A VELOCIDADE MÁXIMA AUMENTA AO SUBIR A MARCHA, PERO A ACELERACIÓN DIMINÚE AO BAIXALA
+10001|A RESPOSTA MELLORA AO SUBIR A MARCHA, PERO O VEHÍCULO TENDE A SER MÁIS INESTABLE
+10002|A RESPOSTA MELLORA AO SUBIR A MARCHA, PERO ESIXE COIDADO NO MANEXO AO AUMENTAR A TORSIÓN
+10003|A RESPOSTA DO FREO MELLORA AO SUBIR A MARCHA, PERO O VEHÍCULO TENDE A DERRAPAR AO FREAR
+10004|OS PNEUMÁTICOS DE 16,5 POLGADAS MELLORAN A ESTABILIDADE NAS CURVAS, O MANEXO FAISE MÁIS PESADO.
+11001|Preme os botóns L1 e R1 para modo borrar
+11002|Solta os botóns L1 e R1 para modo gardar
+12230|Suzuka \ CHUVIOSO
+12231|Paul Ricard \ CHUVIOSO
+12232|Jerez \ CHUVIOSO
+12233|Donington \ CHUVIOSO
+12234|Motegi \ CHUVIOSO
+12235|Mugello \ CHUVIOSO
+12236|Catalunya \ CHUVIOSO
+12237|Assen \ CHUVIOSO
+12238|Le Mans \ CHUVIOSO
+12239|Sachsenring \ CHUVIOSO
+12240|Brno \ CHUVIOSO
+12241|Estoril \ CHUVIOSO
+12242|Valencia \ CHUVIOSO
+12243|Phillip Island \ CHUVIOSO
+12244|Sepang \ CHUVIOSO
+13099|Non dispoñible
+13601|VELOCIDADE MÁXIMA 9  MANEXO 7/ACELERACIÓN 9  FREOS 7
+13602|VELOCIDADE MÁXIMA 8  MANEXO 7/ACELERACIÓN 8  FREOS 8
+13603|VELOCIDADE MÁXIMA 8  MANEXO 8/ACELERACIÓN 7  FREOS 8
+13604|VELOCIDADE MÁXIMA 8  MANEXO 7/ACELERACIÓN 8  FREOS 7
+13605|VELOCIDADE MÁXIMA 7  MANEXO 6/ACELERACIÓN 7  FREOS 6
+13606|VELOCIDADE MÁXIMA 7  MANEXO 7/ACELERACIÓN 6  FREOS 6
+13607|VELOCIDADE MÁXIMA 6  MANEXO 6/ACELERACIÓN 5  FREOS 5
+13608|VELOCIDADE MÁXIMA 6  MANEXO 5/ACELERACIÓN 6  FREOS 5
+13609|VELOCIDADE MÁXIMA 5  MANEXO 6/ACELERACIÓN 5  FREOS 6
+13610|VELOCIDADE MÁXIMA 5  MANEXO 6/ACELERACIÓN 4  FREOS 5
+13611|VELOCIDADE MÁXIMA 8  MANEXO 3/ACELERACIÓN 5  FREOS 4
+13612|VELOCIDADE MÁXIMA 6  MANEXO 4/ACELERACIÓN 5  FREOS 4
+13613|VELOCIDADE MÁXIMA 8  MANEXO 8/ACELERACIÓN 8  FREOS 9 
+13614|VELOCIDADE MÁXIMA 9  MANEXO 9/ACELERACIÓN 8  FREOS 8 
+13615|VELOCIDADE MÁXIMA 9  MANEXO 8/ACELERACIÓN 9  FREOS 8 
+13616|VELOCIDADE MÁXIMA 8  MANEXO 9/ACELERACIÓN 7  FREOS 7 
+13617|VELOCIDADE MÁXIMA 8  MANEXO 8/ACELERACIÓN 7  FREOS 7 
+13619|VELOCIDADE MÁXIMA 8  MANEXO 7/ACELERACIÓN 8  FREOS 7 
+13620|VELOCIDADE MÁXIMA 5  MANEXO 7/ACELERACIÓN 5  FREOS 8 
+13625|VELOCIDADE MÁXIMA 5  MANEXO 7/ACELERACIÓN 4  FREOS 5
+13651|VELOCIDADE MÁXIMA 7  MANEXO 7/ACELERACIÓN 7  FREOS 8
+13652|VELOCIDADE MÁXIMA 8  MANEXO 8/ACELERACIÓN 7  FREOS 7
+13655|VELOCIDADE MÁXIMA 7  MANEXO 8/ACELERACIÓN 7  FREOS 8
+13672|VELOCIDADE MÁXIMA 8  MANEXO 7/ACELERACIÓN 7  FREOS 7
+13673|VELOCIDADE MÁXIMA   MANEXO /ACELERACIÓN   FREOS 
+15001|^Accedendo á Memory Card (PS2) /^da rañura para MEMORY CARD 1.//{38}<3a9a>
+15002|^Non extraias a Memory Card (PS2) nin apagues a consola.
+15003|^Erro ao acceder á Memory Card (PS2) /^da rañura para MEMORY CARD 1!//{38}<3a9c>
+15004|^Insire unha Memory Card (PS2)
+15005|^Erro ao acceder á Memory Card (PS2) /^da rañura para MEMORY CARD 1!//{38}<3a9e>//{38}<3a9f>//{38}<3aa0>
+15006|^Necesitas unha Memory Card (PS2) con polo menos 42 KB /^de espazo libre para gardar datos de MotoGP3.
+15007|^Insire unha Memory Card (PS2) /^na rañura para MEMORY CARD 1.
+15008|^Preme o botón × para comezar o xogo.
+15009|^Erro ao acceder á Memory Card (PS2) /^da rañura para MEMORY CARD 1!//{38}<3aa2>//{38}<3aa3>
+15011|^Preme o botón × para continuar
+15012|^Non hai Memory Card (PS2) /^na rañura para MEMORY CARD 1.//{38}<3aa5>
+15013|^Insire unha Memory Card (PS2) /^na rañura para MEMORY CARD 1.
+15014|^Non hai Memory Card (PS2) /^na rañura para MEMORY CARD 1.//{38}<3aa7>//{38}<3aa8>//{38}<3aa9>
+15015|^Necesitas unha Memory Card (PS2) con polo menos 42 KB /^de espazo libre para gardar os datos de MotoGP3.
+15018|^Non hai Memory Card (PS2) /^na rañura para MEMORY CARD 1.//{38}<3aab>//{38}<3aac>
+15021|^Non hai Memory Card (PS2) /^na rañura para MEMORY CARD 1.//{38}<3aae>
+15022|^Insire unha Memory Card (PS2).
+15023|^Non hai Memory Card (PS2) /^na rañura para MEMORY CARD 1.//{38}<3ab0>//{38}<3ab1>//{38}<3ab2>
+15027|^Non hai Memory Card (PS2) /^na rañura para MEMORY CARD 1.//{38}<3ab4>//{38}<3ab5>
+15030|^Espazo insuficiente na Memory Card (PS2) /^da rañura para MEMORY CARD 1.//{38}<3ab7>//{38}<3ab8>
+15032|^Insire unha Memory Card (PS2) con polo menos 42 KB /^de espazo libre na rañura para MEMORY CARD 1.
+15033|^Espazo insuficiente na Memory Card (PS2) /^da rañura para MEMORY CARD 1./^(cómpren 42 KB de espazo libre)
+15034|^Espazo insuficiente na Memory Card (PS2) /^da rañura para MEMORY CARD 1.//{38}<3abb>//{38}<3abc>//{38}<3abd>
+15038|^Non hai ficheiro do xogo na Memory Card (PS2) /^na rañura para MEMORY CARD 1.//{38}<3abf>
+15039|^Insire unha Memory Card (PS2) cun ficheiro do xogo /^MotoGP3 na rañura para MEMORY CARD 1.
+15040|^Non hai ficheiro do xogo {9c}:{9b} na /^Memory Card (PS2) da rañura para MEMORY CARD 1.//{38}<3ac1>//{38}<3ac2>
+15041|^Insire unha Memory Card (PS2) /^cun ficheiro do xogo {9c}:{9b}.
+15043|^Non hai ficheiro do xogo {9c} na /^Memory Card (PS2) da rañura para MEMORY CARD 1.//{38}<3ac4>
+15044|^As imaxes do perseguidor e a repetición /^non se gardarán.
+15045|^Os datos non gardados perderanse//{38}<3ac6>
+15046|^Cargar o ficheiro de xogo da Memory Card (PS2) /^da rañura para MEMORY CARD 1?
+15047|^Os datos non gardados perderanse//{38}<3ac8>
+15048|^Crear ficheiro novo?
+15049|^Cargar este ficheiro desde a Memory Card (PS2) /^da rañura para MEMORY CARD 1?
+15050|^Cargando desde a Memory Card (PS2) /^da rañura para MEMORY CARD 1. //{38}<3acb>
+15051|^Non extraias a Memory Card (PS2) /^nin apagues a consola!
+15052|^Cargado con éxito.
+15053|^Erro ao cargar! Ficheiro danado.
+15054|^Erro ao cargar!
+15055|^Gardar todos os datos do xogo.//{38}<3ad0>
+15056|^Sobrescribir o ficheiro do xogo {9c}:{9b} na /^Memory Card (PS2) da rañura para MEMORY CARD 1?
+15057|^Gardar todos os datos do xogo.//{38}<3ad2>//{38}<3ad3>
+15058|^Sobrescribir ficheiro {9c}:{9b} na /^Memory Card (PS2) da rañura para MEMORY CARD 1?
+15059|^Nota: Os ficheiros de perseguidor e repetición do /^ficheiro {9c}:{9b} borraranse.
+15060|^Gardar todos os datos do xogo nun novo ficheiro /^da Memory Card (PS2) da rañura para MEMORY CARD 1?//{38}<3ad5>
+15062|^Gardar nun ficheiro novo na Memory Card (PS2) /^da rañura para MEMORY CARD 1?
+15063|^Sobrescribir ficheiro {9c}:{9b} na /^Memory Card (PS2) da rañura para MEMORY CARD 1?//{38}<3ad8>
+15064|^Nota: Os ficheiros de perseguidor e repetición do /^ficheiro {9c}:{9b} borraranse
+15065|^Gardando na Memory Card (PS2) /^da rañura para MEMORY CARD 1.//{38}<3ada>
+15067|^Erro ao gardar!
+15068|^Gardado con éxito.
+15069|^Sobrescribir ficheiro?
+15070|^Gardar nun ficheiro novo?
+15071|^Alcanzouse o número máximo de ficheiros.//{38}<3ae0>
+15072|^Non se pode gardar nun ficheiro novo.
+15073|^Non podes gardar datos do perseguidor, /^nin de repetición se non creas un ficheiro de xogo.//{38}<3ae2>
+15075|^A Memory Card (PS2) da rañura para /^MEMORY CARD 1 non ten formato.//{38}<3ae4>
+15076|^Queres formatar esta Memory Card (PS2) /^e crear un ficheiro de xogo novo?
+15077|^A Memory Card (PS2) da rañura para /^MEMORY CARD 1 non ten formato.//{38}<3ae6>//{38}<3ae7>//{38}<3ae8>
+15078|^Desexas formatar esta Memory Card (PS2) /^e crear un novo ficheiro de xogo?
+15079|^Selecciona NON para comezar o xogo sen gardar.
+15081|^Formatando Memory Card (PS2) /^na rañura para MEMORY CARD 1.//{38}<3aea>
+15083|^Erro ao formatar!
+15084|^Borrar este ficheiro?
+15085|^Borrando da Memory Card (PS2) /^da rañura para MEMORY CARD 1.//{38}<3aee>
+15087|^Ficheiro borrado!
+15088|^Erro ao borrar!
+15089|^Cómpren {9c} KB para gardar este ficheiro./^Gardar repetición na Memory Card (PS2) /^da rañura para MEMORY CARD 1?
+15090|^Cómpren {9c} KB para gardar este ficheiro. /^Gardar imaxes de perseguidor na /^Memory Card (PS2) da rañura para MEMORY CARD 1?
+15091|^Espazo insuficiente na Memory Card (PS2) /^da rañura para MEMORY CARD 1. /^Cómpren {9c} KB de espazo para gardar o ficheiro.
+15092|^Sobrescribir o ficheiro do xogo Moto GP3 na /^Memory Card (PS2) da rañura para MEMORY CARD?
+15093|^Selecciona GARDAR para gardar o ficheiro /^do Novo Corredor./^ /^Podes continuar sen gardar pero non poderás gardar /^os ficheiros do perseguidor nin as repeticións.
+15094|^Non hai ficheiro do xogo {9c} na /^Memory Card (PS2) da rañura para MEMORY CARD 1./^　/^Gardar nun ficheiro novo na Memory Card (PS2) /^da rañura para MEMORY CARD 1?
+15095|^Non hai ficheiro do xogo {9c} na /^Memory Card (PS2) da rañura para MEMORY CARD 1.//{38}<3af8>

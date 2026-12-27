@@ -3,4 +3,14 @@
 /*
 !/.gitignore
 !/README.md
+!/Jugar.cmd
 !/PROGRESO.md
+!/scripts/
+!/vu1recomp/
+!/patches/
+!/.gitattributes
+!/config/
+!/LICENSE
+!/Preparar.cmd
+# Lleva los rotulos originales del juego: solo en local.
+/config/galego-rotulos.txt
